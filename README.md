@@ -1,10 +1,10 @@
 <!-- ===================== HERO ===================== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&height=260&text=Pradeep%20Patel&fontSize=64&fontColor=ffffff&fontAlignY=40&animation=fadeIn&color=0:0f2027,50:203a43,100:2c5364&desc=AI%20%2F%20ML%20Engineer%20%E2%80%A2%20Generative%20%26%20Agentic%20AI%20%E2%80%A2%20Healthcare&descSize=18&descAlignY=62&descColor=00F5FF"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=260&section=header&text=Pradeep%20Patel&fontSize=60&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=AI%20%2F%20ML%20Engineer%20%7C%20Generative%20%26%20Agentic%20AI%20%7C%20Healthcare&descSize=18&descAlignY=58&descColor=00F5FF" alt="header"/>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2400&pause=900&color=00F5FF&center=true&vCenter=true&width=900&height=50&lines=AI%2FML+Engineer+%40+OmniMD+%7C+3%2B+Years+in+Healthcare+AI;LangGraph+Multi-Agent+Platforms+%F0%9F%A4%96;Real-Time+Voice+Agents+%E2%80%94+OpenAI+Realtime+%2B+Twilio+%F0%9F%8E%99%EF%B8%8F;RAG+on+Qdrant+%7C+Gemini+%7C+GPT-4o+%7C+QLoRA;Computer+Vision%3A+YOLOv8+at+0.957+mAP%400.5+%F0%9F%A9%BA;Turning+Models+Into+Production+Systems+%F0%9F%9A%80"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2500&pause=900&color=00F5FF&center=true&vCenter=true&width=800&height=50&lines=AI%2FML+Engineer+at+OmniMD+%7C+3%2B+Years;LangGraph+Multi-Agent+Platforms;Real-Time+Voice+Agents+with+OpenAI+Realtime+%2B+Twilio;RAG+on+Qdrant+%7C+Gemini+%7C+GPT-4o+%7C+QLoRA;Computer+Vision%3A+YOLOv8+at+0.957+mAP;Turning+Models+Into+Production+Systems" alt="typing"/>
 </p>
 
 <p align="center">
@@ -33,7 +33,7 @@ I design for regulated environments: **PHI encryption & de-identification, audit
 > 🚫 I don't build demos. ✅ I ship **production-grade AI**, from prompt and model design to FastAPI, Docker/Jenkins and Prometheus/OpenTelemetry monitoring.
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3000&pause=600&color=7C3AED&center=true&vCenter=true&width=700&lines=%F0%9F%94%AD+Currently+building+agentic+AI+for+clinical+workflows;%F0%9F%8C%B1+Exploring+MCP+servers%2C+guardrails+%26+LLM+cost+optimization;%E2%9A%A1+Open+to+AI%2FML+Engineer+%2F+Data+Scientist+roles"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3000&pause=600&color=7C3AED&center=true&vCenter=true&width=700&height=40&lines=Currently+building+agentic+AI+for+clinical+workflows;Exploring+MCP+servers%2C+guardrails+and+LLM+cost+optimization;Open+to+AI%2FML+Engineer+and+Data+Scientist+roles" alt="status"/>
 </p>
 
 ---
@@ -115,7 +115,7 @@ I design for regulated environments: **PHI encryption & de-identification, audit
 ## 🧬 Tech Universe
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,fastapi,flask,docker,kubernetes,nginx,postgres,redis,mysql,mongodb,pytorch,tensorflow,opencv,sklearn,pandas,numpy,linux,git,github,jenkins,gcp,prometheus,grafana,vscode&perline=12"/>
+  <img src="https://skillicons.dev/icons?i=python,fastapi,flask,docker,kubernetes,nginx,postgres,redis,mysql,mongodb,pytorch,tensorflow,opencv,sklearn,linux,git,github,jenkins,gcp,prometheus,grafana,vscode&perline=11"/>
 </p>
 
 **🤖 Generative AI & Agents**
@@ -163,6 +163,7 @@ I design for regulated environments: **PHI encryption & de-identification, audit
   <img src="https://img.shields.io/badge/ONNX%20Runtime-005CED?style=flat-square&logo=onnx&logoColor=white"/>
   <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
   <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"/>
 </p>
 
 **⚙️ Backend, Data & DevOps**
@@ -221,9 +222,11 @@ I design for regulated environments: **PHI encryption & de-identification, audit
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=pradippatel00754&theme=react-dark&hide_border=true&bg_color=0d1117&color=00f5ff&line=7c3aed&point=ffffff"/>
 </p>
 
+---
+
 ## 🎓 Education
 
-**B.Tech/Bachelor of Information Technology**, Swarrnim Startup & Innovation University (2019-2023)
+**Bachelor of Information Technology**, Swarrnim Startup & Innovation University (2019-2023)
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%"/>
