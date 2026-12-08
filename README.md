@@ -1,6 +1,6 @@
 <!-- ===================== HERO ===================== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=260&section=header&text=Pradeep%20Patel&fontSize=60&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=AI%20%2F%20ML%20Engineer%20%7C%20Generative%20%26%20Agentic%20AI%20%7C%20Healthcare&descSize=18&descAlignY=58&descColor=00F5FF" alt="header"/>
+  <img src="banner.svg" alt="Pradeep Patel banner" width="100%"/>
 </p>
 
 <p align="center">
@@ -212,14 +212,14 @@ I design for regulated environments: **PHI encryption & de-identification, audit
 ## 📈 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=pradippatel00754&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pradippatel00754&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117"/>
+  <img src="https://img.shields.io/github/followers/pradippatel00754?style=for-the-badge&logo=github&logoColor=white&color=203a43&labelColor=0d1117"/>
+  <img src="https://komarev.com/ghpvc/?username=pradippatel00754&label=Profile%20Views&color=00b8d4&style=for-the-badge"/>
 </p>
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=pradippatel00754&theme=tokyonight&hide_border=true&background=0d1117"/>
 </p>
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=pradippatel00754&theme=react-dark&hide_border=true&bg_color=0d1117&color=00f5ff&line=7c3aed&point=ffffff"/>
+  <img src="https://ghchart.rshah.org/00f5ff/pradippatel00754" alt="Contribution chart" width="85%"/>
 </p>
 
 ---
