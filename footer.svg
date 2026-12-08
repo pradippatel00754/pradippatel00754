@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="170" viewBox="0 0 1000 170">
+  <defs>
+    <linearGradient id="fbg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1b1245"/>
+      <stop offset="50%" stop-color="#14283a"/>
+      <stop offset="100%" stop-color="#0b1320"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7c3aed"/>
+      <stop offset="100%" stop-color="#00f5ff"/>
+    </linearGradient>
+    <pattern id="fgrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.04"/>
+    </pattern>
+  </defs>
+  <rect width="1000" height="170" rx="14" fill="url(#fbg)"/>
+  <rect width="1000" height="170" rx="14" fill="url(#fgrid)"/>
+
+  <!-- tagline -->
+  <text x="500" y="44" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-style="italic" fill="#e2e8f0">
+    "Models are easy. Production is the real challenge."
+    <animate attributeName="opacity" values="0.7;1;0.7" dur="4s" repeatCount="indefinite"/>
+  </text>
+
+  <!-- pipeline stages -->
+  <g font-family="Consolas, 'Courier New', monospace" font-size="13" text-anchor="middle" fill="#cbd5e1">
+    <rect x="130" y="68" width="130" height="30" rx="6" fill="#0b1320" stroke="#00f5ff" stroke-opacity="0.6"/>
+    <text x="195" y="88">train</text>
+    <rect x="320" y="68" width="130" height="30" rx="6" fill="#0b1320" stroke="#a78bfa" stroke-opacity="0.6"/>
+    <text x="385" y="88">build image</text>
+    <rect x="550" y="68" width="130" height="30" rx="6" fill="#0b1320" stroke="#22c55e" stroke-opacity="0.6"/>
+    <text x="615" y="88">deploy</text>
+    <rect x="740" y="68" width="130" height="30" rx="6" fill="#0b1320" stroke="#f59e0b" stroke-opacity="0.6"/>
+    <text x="805" y="88">monitor</text>
+  </g>
+  <g stroke="#94a3b8" stroke-opacity="0.5" stroke-width="2" stroke-dasharray="5 5">
+    <line x1="262" y1="83" x2="318" y2="83"><animate attributeName="stroke-dashoffset" from="0" to="-20" dur="1s" repeatCount="indefinite"/></line>
+    <line x1="452" y1="83" x2="548" y2="83"><animate attributeName="stroke-dashoffset" from="0" to="-20" dur="1s" repeatCount="indefinite"/></line>
+    <line x1="682" y1="83" x2="738" y2="83"><animate attributeName="stroke-dashoffset" from="0" to="-20" dur="1s" repeatCount="indefinite"/></line>
+  </g>
+  <circle r="5" fill="#00f5ff"><animateMotion dur="3s" repeatCount="indefinite" path="M262,83 L318,83 L452,83 L548,83 L682,83 L738,83"/></circle>
+
+  <!-- progress bar -->
+  <rect x="130" y="118" width="740" height="10" rx="5" fill="#0b1320" stroke="#ffffff" stroke-opacity="0.12"/>
+  <rect x="130" y="118" width="0" height="10" rx="5" fill="url(#bar)">
+    <animate attributeName="width" values="0;740;740" keyTimes="0;0.7;1" dur="5s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- status -->
+  <circle cx="352" cy="151" r="5" fill="#22c55e">
+    <animate attributeName="opacity" values="1;0.2;1" dur="1.4s" repeatCount="indefinite"/>
+  </circle>
+  <text x="366" y="156" font-family="Consolas, 'Courier New', monospace" font-size="14" fill="#86efac">all agents online  |  latency nominal  |  guardrails active</text>
+</svg>
