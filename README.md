@@ -1,10 +1,10 @@
 <!-- ===================== HERO ===================== -->
 <p align="center">
-  <img src="banner.svg" alt="Pradeep Patel banner" width="100%"/>
+  <img src="banner.svg" alt="Pradeep Patel: AI agents banner" width="100%"/>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2500&pause=900&color=00F5FF&center=true&vCenter=true&width=800&height=50&lines=AI%2FML+Engineer+at+OmniMD+%7C+3%2B+Years;LangGraph+Multi-Agent+Platforms;Real-Time+Voice+Agents+with+OpenAI+Realtime+%2B+Twilio;RAG+on+Qdrant+%7C+Gemini+%7C+GPT-4o+%7C+QLoRA;Computer+Vision%3A+YOLOv8+at+0.957+mAP;Turning+Models+Into+Production+Systems" alt="typing"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2500&pause=900&color=00F5FF&center=true&vCenter=true&width=800&height=50&lines=AI%2FML+Engineer+%7C+3%2B+Years+in+Healthcare+AI;LangGraph+Multi-Agent+Platforms;Real-Time+Voice+Agents+with+OpenAI+Realtime+%2B+Twilio;RAG+on+Qdrant+%7C+Gemini+%7C+GPT-4o+%7C+QLoRA;Computer+Vision%3A+YOLOv8+at+0.957+mAP;Turning+Models+Into+Production+Systems" alt="typing"/>
 </p>
 
 <p align="center">
@@ -27,7 +27,7 @@
   <img src="https://img.shields.io/badge/Location-Ahmedabad%2C%20India-F59E0B?style=for-the-badge"/>
 </p>
 
-AI/ML Engineer at **OmniMD** shipping production AI for healthcare. I build **LangGraph multi-agent platforms**, **real-time voice agents**, **RAG systems on Qdrant**, **Gemini-based meeting and video intelligence**, and **computer vision for wound measurement**.
+AI/ML Engineer shipping production AI for healthcare. I build **LangGraph multi-agent platforms**, **real-time voice agents**, **RAG systems on Qdrant**, **Gemini-based meeting and video intelligence**, and **computer vision for wound measurement**.
 I design for regulated environments: **PHI encryption & de-identification, audit logging, FHIR output, JWT auth and per-request LLM cost tracking**.
 
 > 🚫 I don't build demos. ✅ I ship **production-grade AI**, from prompt and model design to FastAPI, Docker/Jenkins and Prometheus/OpenTelemetry monitoring.
@@ -54,7 +54,7 @@ I design for regulated environments: **PHI encryption & de-identification, audit
 <details open>
 <summary><b>🩺 AI Clinician Platform: AI Medical Scribe & Clinical Assistant</b> <i>(GPT-4o · LangGraph · FastAPI)</i></summary>
 
-- Production clinical AI backend integrated with the OmniOne EHR; every service is a LangGraph multi-node workflow with parallel LLM calls
+- Production clinical AI backend integrated with an EHR; every service is a LangGraph multi-node workflow with parallel LLM calls
 - Streams structured **SOAP notes and 13+ chart sections** over SSE; live assistance over WebSockets with AssemblyAI streaming STT
 - **RL personalization loop** learns clinician edits: hybrid regex-then-LLM diff handles 70-80% of edits deterministically, **cutting learning cost by 65%**
 - Text-to-SQL chatbot, patient summaries, medical-literature assistant; PHI secured with JWT, Fernet and full audit logging
@@ -233,10 +233,10 @@ I design for regulated environments: **PHI encryption & de-identification, audit
 </p>
 
 <p align="center">
-  <i>"Models are easy. Production is the real challenge."</i> 🚀<br/><br/>
   <a href="https://www.linkedin.com/in/pradeep-patel-341b55146/"><img src="https://img.shields.io/badge/Let's%20Connect-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin"/></a>
 </p>
 
+<!-- ===================== FOOTER ===================== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=140&section=footer&animation=twinkling&color=0:2c5364,100:0f2027"/>
+  <img src="footer.svg" alt="Agents online footer" width="100%"/>
 </p>
